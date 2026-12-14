@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Varish Valleti. Full-stack engineer in Hyderabad. Builds the interface and the system behind it." />
+<img src="assets/masthead.svg" width="100%" alt="Varish Valleti. Full-stack engineer in Hyderabad. Builds the interface and the system behind it." />
 
 <p align="center">
   <a href="https://linkedin.com/in/valletivarish"><img src="https://img.shields.io/badge/LinkedIn-1B1A17?style=flat-square&logo=linkedin&logoColor=F3EEE3"/></a>
