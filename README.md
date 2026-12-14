@@ -1,13 +1,38 @@
-## Hi, I'm Varish
+<h1 align="center">Varish Valleti</h1>
+<p align="center"><strong>Full-Stack Engineer · React · Spring Boot · AWS</strong></p>
 
-I'm a software engineer in Hyderabad, and I like working on both sides of a product. On the front end I build with React and TypeScript, and I'll reach for Three.js or Framer Motion when a page deserves a bit more life. On the back end I write Java and Spring Boot.
+<p align="center">
+  <a href="https://valletivarish52.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0B0B0B?style=for-the-badge&logo=vercel&logoColor=CDE64B"/></a>
+  <a href="https://linkedin.com/in/valletivarish"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/varishvalleti52"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+</p>
 
-For the last couple of years I've been at Monocept, working on the policy platforms Axis Max Life Insurance agents use every day. Most of my time goes into making things faster and more dependable. One policy search used to take up to 15 seconds in the worst case; after some MongoDB indexing and running the external calls in parallel, it comes back in under 3. I also tracked down a data-mapping bug that had affected more than 3,000 policies, and helped clean up enough of the codebase to cut production errors roughly in half.
+I'm a software engineer in Hyderabad who enjoys both ends of a product. I build interfaces in React and TypeScript, and the Spring Boot services that sit behind them.
 
-I was part of a platform modernization that moved 12 insurance products onto a new setup, and that work earned me Axis Max Life's Excellence Award for FY25–26.
+At Monocept I work on the policy platforms Axis Max Life Insurance agents use every day, and most of my time goes into making them faster and more dependable. A policy search that could take 15 seconds now comes back in under 3. I tracked down a data-mapping bug that had touched more than 3,000 policies, and helped cut production errors roughly in half. Moving 12 products onto a new platform earned me Axis Max Life's Excellence Award for FY25–26.
 
-Outside work, I built [Guardian Life Assurance](https://github.com/valletivarish/guardian_life_assurance), a full-stack insurance management app with policies, claims, commissions and dashboards for each role ([live here](https://guardianlifeassurance.vercel.app)). I also keep a steady [LeetCode](https://leetcode.com/u/varishvalleti52) habit.
+## Code worth reading
 
-The tools I use most are React, TypeScript, Java, Spring Boot, MongoDB, Redis, Kafka and AWS.
+| Project | What it is | Links |
+| :--- | :--- | :--- |
+| **Portfolio** | My personal site. A multilingual intro, a Three.js hero and scroll-driven motion, kept to a small bundle. React, TypeScript, Framer Motion. | [Repo](https://github.com/valletivarish52/portfolio) · [Live](https://valletivarish52.github.io/portfolio/) |
+| **Guardian Life Assurance** | An insurance management app with policies, claims, commissions and a dashboard for each role. React, Spring Boot, MySQL. | [Repo](https://github.com/valletivarish/guardian_life_assurance) · [Live](https://guardianlifeassurance.vercel.app) |
 
-If you'd like to talk, find me on [LinkedIn](https://linkedin.com/in/valletivarish) or have a look at my [website](https://valletivarish52.github.io/portfolio/).
+## Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,threejs,js,html,css&theme=dark" alt="React, TypeScript, Next.js, Three.js, JavaScript, HTML, CSS" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=java,spring,mongodb,mysql,redis,kafka,aws,docker,jenkins&theme=dark" alt="Java, Spring, MongoDB, MySQL, Redis, Kafka, AWS, Docker, Jenkins" />
+</p>
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/valletivarish/valletivarish/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/valletivarish/valletivarish/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=valletivarish&show_icons=true&hide_border=true&bg_color=0B0B0B&title_color=CDE64B&icon_color=CDE64B&text_color=F2F2EF&hide=stars,issues" height="165" alt="GitHub stats" />
+</p>
