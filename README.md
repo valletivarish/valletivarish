@@ -2,7 +2,7 @@
 <p align="center"><strong>Java Backend Developer · Spring Boot · Microservices · AWS</strong></p>
 
 <p align="center">
-  <a href="https://valletivarish52.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-0B0B0B?style=for-the-badge&logo=vercel&logoColor=CDE64B"/></a>
+  <a href="https://valletivarish52.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0B0B0B?style=for-the-badge&logo=vercel&logoColor=CDE64B"/></a>
   <a href="https://linkedin.com/in/valletivarish"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://leetcode.com/u/varishvalleti52"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
   <a href="mailto:varishvalleti52@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -27,8 +27,8 @@ Java backend developer at **Monocept**, building Spring Boot microservices and R
 | Project | What it is | Links |
 | :--- | :--- | :--- |
 | **Guardian Life Assurance** | Full-stack insurance management: policies, claims, commissions, dashboards. Spring Boot, React, MySQL. | [Repo](https://github.com/valletivarish/guardian_life_assurance) · [Live](https://guardianlifeassurance.vercel.app) |
-| **Portfolio** | This profile's site. Next.js, GSAP, Lenis. | [Repo](https://github.com/valletivarish/valleti-varish) · [Live](https://valletivarishdev.vercel.app) |
-| **Portfolio v2** | Multilingual cinematic preloader, Three.js hero, Framer Motion. | [Repo](https://github.com/valletivarish52/portfolio) |
+| **Portfolio v1** | Earlier portfolio site. Next.js, GSAP, Lenis. | [Repo](https://github.com/valletivarish/valleti-varish) · [Live](https://valletivarishdev.vercel.app) |
+| **Portfolio** | Current portfolio. Multilingual cinematic preloader, Three.js hero, Framer Motion. | [Repo](https://github.com/valletivarish52/portfolio) · [Live](https://valletivarish52.github.io/portfolio/) |
 
 ## Toolbox
 
