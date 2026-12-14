@@ -1,5 +1,6 @@
-<h1 align="center">Varish Valleti</h1>
-<p align="center">Full-stack engineer. I design and build interfaces, and the Spring Boot services behind them.</p>
+<a href="https://valletivarish52.github.io/portfolio/">
+  <img src="assets/hero.svg" width="100%" alt="Varish Valleti. Full-stack engineer, Hyderabad. Interfaces in React, systems in Spring Boot." />
+</a>
 
 <p align="center">
   <a href="https://valletivarish52.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0B0B0B?style=for-the-badge&logo=vercel&logoColor=CDE64B"/></a>
@@ -8,54 +9,34 @@
   <a href="mailto:varishvalleti52@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
+I work on both ends of the product. On the front, interfaces with considered type, motion and performance budgets. On the back, Spring Boot services for Axis Max Life Insurance at Monocept, where the job is keeping policy platforms fast and correct.
+
+<img src="assets/stack.svg" width="100%" alt="Frontend: React, TypeScript, Three.js, Framer Motion. Backend: React to Spring Boot to Redis, MongoDB and Kafka/SQS; worst-case policy search from 15s to under 3s." />
+
+<img src="assets/impact.svg" width="100%" alt="15s to under 3s worst-case API response; 3,000+ policies restored; production exceptions down 50% with 600+ Sonar issues cleared; 12 products migrated, FY25-26 Excellence Award." />
+
+## Featured build
+
 <a href="https://valletivarish52.github.io/portfolio/">
-  <img src="assets/portfolio-scroll.gif" width="100%" alt="Scrolling through the portfolio: hero, impact numbers, selected work, case studies, about" />
+  <img src="assets/portfolio-scroll.gif" width="100%" alt="Scrolling through the portfolio" />
 </a>
 
-<p align="center"><sub>
-  <a href="https://valletivarish52.github.io/portfolio/">valletivarish52.github.io/portfolio</a> · React 18, TypeScript, Framer Motion, Three.js, Lenis
-</sub></p>
+**[Portfolio](https://valletivarish52.github.io/portfolio/)**: React 18, TypeScript, Framer Motion, Three.js and Lenis. Core bundle around 105 KB gzipped, WebGL code-split, reduced motion respected. [Code](https://github.com/valletivarish52/portfolio)
 
-## Inside the portfolio
-
-<table>
-  <tr>
-    <td width="50%"><img src="assets/hero.png" alt="Hero with outlined display type" /></td>
-    <td width="50%"><img src="assets/impact.png" alt="Impact numbers and experience" /></td>
-  </tr>
-  <tr>
-    <td><sub><b>Hero.</b> Solid and outlined display type, mono metadata, grain texture.</sub></td>
-    <td><sub><b>Impact.</b> Numbers first, then the role and what it shipped.</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/work.png" alt="Selected work grid with generative line art" /></td>
-    <td><img src="assets/case-studies.png" alt="Case study cards" /></td>
-  </tr>
-  <tr>
-    <td><sub><b>Selected work.</b> Generative flow-line artwork per project, asymmetric grid.</sub></td>
-    <td><sub><b>Case studies.</b> Each project opens into its own write-up.</sub></td>
-  </tr>
-</table>
-
-**How it's built**
-
-- Core bundle around 105 KB gzipped, with the WebGL scene code-split out of it
-- Smooth scroll with Lenis and motion with Framer Motion, with reduced-motion settings respected
-- Keyboard shortcut menu on Cmd+K
-
-## Other work
-
-**Guardian Life Assurance**: full-stack insurance management with policies, claims, commissions and role-based dashboards. React, Spring Boot, MySQL. [Live](https://guardianlifeassurance.vercel.app) · [Code](https://github.com/valletivarish/guardian_life_assurance)
-
-## Day job
-
-Software engineer at Monocept, working on Axis Max Life Insurance's policy platforms. Highlights: worst-case policy search cut from 15s to under 3s, a data-mapping incident affecting 3,000+ policies fixed, and the FY25–26 Excellence Award for migrating 12 products.
+**[Guardian Life Assurance](https://guardianlifeassurance.vercel.app)**: full-stack insurance management with policies, claims, commissions and role-based dashboards. React, Spring Boot, MySQL. [Code](https://github.com/valletivarish/guardian_life_assurance)
 
 ## Toolbox
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,threejs,js,html,css,java,spring,mongodb,redis,aws&theme=dark&perline=6" alt="tech stack" />
-</p>
+<table>
+  <tr>
+    <td width="160"><sub>FRONTEND</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=react,ts,nextjs,threejs,js,html,css,bootstrap&theme=dark" alt="React, TypeScript, Next.js, Three.js, JavaScript, HTML, CSS, Bootstrap" /></td>
+  </tr>
+  <tr>
+    <td><sub>BACKEND AND CLOUD</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,mongodb,mysql,redis,kafka,aws,docker,jenkins,maven&theme=dark" alt="Java, Spring, MongoDB, MySQL, Redis, Kafka, AWS, Docker, Jenkins, Maven" /></td>
+  </tr>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/valletivarish/valletivarish/output/github-contribution-grid-snake-dark.svg" />

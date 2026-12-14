@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+  <defs>
+    <style>
+      .sans{font-family:'Inter','SF Pro Display',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+      .mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}
+      .sk{fill:#1E1E1C}
+      .in{opacity:0;animation:in 6s cubic-bezier(.2,.8,.2,1) infinite}
+      .i1{animation-delay:.2s}.i2{animation-delay:.45s}.i3{animation-delay:.7s}.i4{animation-delay:.95s}.i5{animation-delay:1.2s}
+      @keyframes in{0%{opacity:0;transform:translateY(12px)}12%,85%{opacity:1;transform:none}100%{opacity:0}}
+      .cursor{animation:cur 6s cubic-bezier(.6,0,.3,1) infinite}
+      @keyframes cur{0%,20%{transform:translate(470px,210px)}45%,60%{transform:translate(110px,322px)}100%{transform:translate(470px,210px)}}
+      .ripple{opacity:0;transform-box:fill-box;transform-origin:center;animation:rip 6s ease-out infinite}
+      @keyframes rip{0%,46%{opacity:0;transform:scale(.4)}48%{opacity:.8;transform:scale(.4)}62%{opacity:0;transform:scale(2.4)}100%{opacity:0}}
+      .btn{animation:btn 6s infinite}
+      @keyframes btn{0%,46%,60%,100%{fill:#CDE64B}48%,55%{fill:#E6F59A}}
+      .wire{fill:none;stroke:#F2F2EF;stroke-opacity:.14;stroke-width:1.5}
+      .node rect{fill:#141413;stroke:#F2F2EF;stroke-opacity:.12}
+      .hot rect{stroke:#CDE64B;stroke-opacity:.7}
+      .slow{animation:slow 6s infinite}.fast{animation:fast 6s infinite}
+      @keyframes slow{0%,40%{opacity:1}50%,100%{opacity:0}}
+      @keyframes fast{0%,40%{opacity:0}50%,100%{opacity:1}}
+      .bar{transform-box:fill-box;transform-origin:left;animation:bar 6s cubic-bezier(.6,0,.2,1) infinite}
+      @keyframes bar{0%,40%{transform:scaleX(1)}55%,100%{transform:scaleX(.19)}}
+    </style>
+  </defs>
+
+  <!-- FRONTEND CARD -->
+  <rect x=".5" y=".5" width="589" height="459" rx="19.5" fill="#0B0B0B" stroke="#F2F2EF" stroke-opacity=".08"/>
+  <text class="mono" x="36" y="48" font-size="12" letter-spacing="2" fill="#CDE64B">01 / FRONTEND</text>
+  <text class="sans" x="36" y="80" font-size="24" font-weight="700" fill="#F2F2EF">What people see</text>
+
+  <g transform="translate(36 106)">
+    <rect width="518" height="290" rx="10" fill="#121211" stroke="#F2F2EF" stroke-opacity=".1"/>
+    <path d="M0 10a10 10 0 0 1 10-10h498a10 10 0 0 1 10 10v20H0z" fill="#1A1A18"/>
+    <circle cx="16" cy="15" r="4" fill="#3A3A37"/><circle cx="30" cy="15" r="4" fill="#3A3A37"/><circle cx="44" cy="15" r="4" fill="#3A3A37"/>
+    <rect x="170" y="8" width="180" height="14" rx="7" fill="#232320"/>
+    <g class="in i1"><rect x="20" y="48" width="26" height="8" rx="2" fill="#F2F2EF"/><rect class="sk" x="330" y="48" width="38" height="8" rx="2"/><rect class="sk" x="378" y="48" width="38" height="8" rx="2"/><rect class="sk" x="426" y="48" width="38" height="8" rx="2"/><circle cx="486" cy="52" r="5" fill="#CDE64B"/></g>
+    <g class="in i2"><rect x="20" y="86" width="230" height="30" rx="3" fill="#F2F2EF"/><rect x="20" y="124" width="250" height="30" rx="3" fill="none" stroke="#F2F2EF" stroke-opacity=".7"/></g>
+    <g class="in i3"><rect class="sk" x="20" y="168" width="200" height="7" rx="3"/><rect class="sk" x="20" y="182" width="150" height="7" rx="3"/></g>
+    <g class="in i4"><rect class="btn" x="20" y="204" width="110" height="28" rx="14"/><text class="sans" x="75" y="223" font-size="11" font-weight="700" fill="#0B0B0B" text-anchor="middle">View work</text>
+      <circle class="ripple" cx="75" cy="218" r="14" fill="none" stroke="#CDE64B" stroke-width="2"/></g>
+    <g class="in i5">
+      <rect x="300" y="86" width="196" height="96" rx="6" fill="#171716" stroke="#F2F2EF" stroke-opacity=".08"/>
+      <path d="M312 170 C 350 110, 390 160, 430 110 S 480 100, 486 96" fill="none" stroke="#CDE64B" stroke-width="1.5"/>
+      <path d="M312 176 C 360 130, 400 170, 440 130 S 480 120, 486 118" fill="none" stroke="#F2F2EF" stroke-opacity=".3"/>
+      <rect x="300" y="194" width="94" height="72" rx="6" fill="#171716" stroke="#F2F2EF" stroke-opacity=".08"/>
+      <rect x="402" y="194" width="94" height="72" rx="6" fill="#171716" stroke="#F2F2EF" stroke-opacity=".08"/>
+      <rect class="sk" x="312" y="248" width="50" height="6" rx="3"/><rect class="sk" x="414" y="248" width="50" height="6" rx="3"/>
+    </g>
+  </g>
+  <g class="cursor"><path d="M0 0 L0 18 L5 13 L9 22 L12 21 L8 12 L15 12 Z" fill="#F2F2EF" stroke="#0B0B0B" stroke-width="1"/></g>
+  <text class="mono" x="36" y="430" font-size="12" fill="#8A8A85">React · TypeScript · Three.js · Framer Motion · GSAP</text>
+
+  <!-- BACKEND CARD -->
+  <g transform="translate(610 0)">
+    <rect x=".5" y=".5" width="589" height="459" rx="19.5" fill="#0B0B0B" stroke="#F2F2EF" stroke-opacity=".08"/>
+    <text class="mono" x="36" y="48" font-size="12" letter-spacing="2" fill="#CDE64B">02 / BACKEND</text>
+    <text class="sans" x="36" y="80" font-size="24" font-weight="700" fill="#F2F2EF">What keeps it fast</text>
+
+    <path id="w1" class="wire" d="M112 200 H 230"/>
+    <path id="w2" class="wire" d="M346 200 C 390 200, 390 150, 434 150"/>
+    <path id="w3" class="wire" d="M346 200 C 390 200, 390 250, 434 250"/>
+    <path id="w4" class="wire" d="M288 228 V 300"/>
+
+    <g class="node mono" font-size="12" fill="#F2F2EF" text-anchor="middle">
+      <g><rect x="36" y="176" width="76" height="48" rx="8"/><text x="74" y="205">React</text></g>
+      <g class="hot"><rect x="230" y="172" width="116" height="56" rx="8"/><text x="288" y="198">Spring Boot</text><text x="288" y="214" fill="#8A8A85" font-size="10">REST · Security</text></g>
+      <g><rect x="434" y="126" width="116" height="48" rx="8"/><text x="492" y="155">Redis cache</text></g>
+      <g><rect x="434" y="226" width="116" height="48" rx="8"/><text x="492" y="255">MongoDB</text></g>
+      <g><rect x="230" y="300" width="116" height="44" rx="8"/><text x="288" y="327">Kafka · SQS</text></g>
+    </g>
+
+    <g fill="#CDE64B">
+      <circle r="4"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#w1"/></animateMotion></circle>
+      <circle r="4" visibility="hidden"><set attributeName="visibility" to="visible" begin="1s"/><animateMotion dur="2s" begin="1s" repeatCount="indefinite"><mpath href="#w1"/></animateMotion></circle>
+      <circle r="3.5" visibility="hidden"><set attributeName="visibility" to="visible" begin=".4s"/><animateMotion dur="1.6s" begin=".4s" repeatCount="indefinite"><mpath href="#w2"/></animateMotion></circle>
+      <circle r="3.5" fill="#F2F2EF" visibility="hidden"><set attributeName="visibility" to="visible" begin=".9s"/><animateMotion dur="2.2s" begin=".9s" repeatCount="indefinite"><mpath href="#w3"/></animateMotion></circle>
+      <circle r="3.5" fill="#F2F2EF" visibility="hidden"><set attributeName="visibility" to="visible" begin=".2s"/><animateMotion dur="1.8s" begin=".2s" repeatCount="indefinite"><mpath href="#w4"/></animateMotion></circle>
+    </g>
+
+    <g transform="translate(36 380)">
+      <text class="mono" y="0" font-size="11" letter-spacing="1.5" fill="#8A8A85">WORST-CASE POLICY SEARCH</text>
+      <rect y="14" width="440" height="6" rx="3" fill="#1E1E1C"/>
+      <rect class="bar" y="14" width="440" height="6" rx="3" fill="#CDE64B"/>
+      <text class="sans slow" x="518" y="22" font-size="22" font-weight="700" fill="#8A8A85" text-anchor="end">15s</text>
+      <text class="sans fast" x="518" y="22" font-size="22" font-weight="700" fill="#CDE64B" text-anchor="end">&lt;3s</text>
+    </g>
+    <text class="mono" x="36" y="430" font-size="12" fill="#8A8A85">Java · Spring Boot · MongoDB · Redis · Kafka · AWS</text>
+  </g>
+</svg>
