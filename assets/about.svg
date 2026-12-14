@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs><style>
+      .serif{font-family:Georgia,"Iowan Old Style","Times New Roman",serif}
+      .mono{font-family:"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+      .up{opacity:0;animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+      @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+      .rule{stroke-dasharray:1200;stroke-dashoffset:1200;animation:rule 1.6s cubic-bezier(.6,0,.2,1) forwards}
+      @keyframes rule{to{stroke-dashoffset:0}}
+      .d1{animation-delay:.1s}.d2{animation-delay:.4s}
+  </style></defs>
+  <rect width="1200" height="380" rx="18" fill="#F3EEE3"/>
+  <path class="rule" d="M600 56V324" stroke="#1B1A17" stroke-width=".8"/>
+
+  <g class="up d1">
+    <text class="mono" x="56" y="70" font-size="12" letter-spacing="2.5" fill="#D9482B">I. THE FRONT</text>
+    <text class="serif" x="56" y="124" font-size="40" fill="#1B1A17" letter-spacing="-1">Interfaces people <tspan font-style="italic">enjoy.</tspan></text>
+    <g class="serif" font-size="19" fill="#3A3832">
+      <text x="56" y="176">Type, layout and motion treated as engineering,</text>
+      <text x="56" y="204">not decoration. Small bundles, fast first paint,</text>
+      <text x="56" y="232">3D that loads only when it is needed, and motion</text>
+      <text x="56" y="260">that respects reduced-motion settings.</text>
+    </g>
+    <text class="mono" x="56" y="318" font-size="12" letter-spacing="1" fill="#1B1A17">React · TypeScript · Three.js · Framer Motion · GSAP</text>
+  </g>
+
+  <g class="up d2">
+    <text class="mono" x="648" y="70" font-size="12" letter-spacing="2.5" fill="#D9482B">II. THE BACK</text>
+    <text class="serif" x="648" y="124" font-size="40" fill="#1B1A17" letter-spacing="-1">Systems that stay <tspan font-style="italic">quick.</tspan></text>
+    <g class="serif" font-size="19" fill="#3A3832">
+      <text x="648" y="176">Spring Boot microservices for Axis Max Life</text>
+      <text x="648" y="204">Insurance at Monocept. Indexes, caches and</text>
+      <text x="648" y="232">async queues that keep policy platforms fast,</text>
+      <text x="648" y="260">and correct under real production load.</text>
+    </g>
+    <text class="mono" x="648" y="318" font-size="12" letter-spacing="1" fill="#1B1A17">Java · Spring Boot · MongoDB · Redis · DynamoDB · SQS · AWS</text>
+  </g>
+</svg>
