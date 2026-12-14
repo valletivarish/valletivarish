@@ -43,22 +43,9 @@
 - Smooth scroll with Lenis and motion with Framer Motion, with reduced-motion settings respected
 - Keyboard shortcut menu on Cmd+K
 
-## Earlier work
+## Other work
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://valletivarishdev.vercel.app"><img src="assets/portfolio-v1.png" alt="Portfolio v1 hero" /></a></td>
-    <td width="50%">
-      <b>Portfolio v1</b><br/>
-      <sub>Next.js, GSAP, Lenis. A light, centred layout with gradient type and a dark-mode toggle.</sub><br/><br/>
-      <a href="https://valletivarishdev.vercel.app">Live</a> · <a href="https://github.com/valletivarish/valleti-varish">Code</a>
-      <br/><br/>
-      <b>Guardian Life Assurance</b><br/>
-      <sub>Full-stack insurance management: policies, claims, commissions and role-based dashboards. React, Spring Boot, MySQL.</sub><br/><br/>
-      <a href="https://guardianlifeassurance.vercel.app">Live</a> · <a href="https://github.com/valletivarish/guardian_life_assurance">Code</a>
-    </td>
-  </tr>
-</table>
+**Guardian Life Assurance**: full-stack insurance management with policies, claims, commissions and role-based dashboards. React, Spring Boot, MySQL. [Live](https://guardianlifeassurance.vercel.app) · [Code](https://github.com/valletivarish/guardian_life_assurance)
 
 ## Day job
 
