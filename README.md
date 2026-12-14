@@ -1,5 +1,5 @@
 <h1 align="center">Varish Valleti</h1>
-<p align="center"><strong>Java Backend Engineer · Spring Boot · AWS</strong></p>
+<p align="center"><strong>Java Backend Developer · Spring Boot · Microservices · AWS</strong></p>
 
 <p align="center">
   <a href="https://valletivarish52.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-0B0B0B?style=for-the-badge&logo=vercel&logoColor=CDE64B"/></a>
@@ -8,9 +8,19 @@
   <a href="mailto:varishvalleti52@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-- Backend engineer on a production insurance platform: Spring Boot services on AWS, MongoDB and Redis under real load
-- I optimize for the things users feel: latency, reliability, clean releases
-- Currently building **Buyzaar**, an event-driven microservices project, and keeping a LeetCode habit
+Java backend developer at **Monocept**, building Spring Boot microservices and REST APIs for **Axis Max Life Insurance** (since May 2024). Based in Hyderabad.
+
+- Cut worst-case API response time by **80% (15s → under 3s)** with MongoDB indexing and parallel external calls
+- Fixed a production data-mapping issue affecting **3,000+ policies** and restored end-to-end data integrity
+- Cleared **600+ SonarQube issues** and helped cut production exceptions by **50%** in a Kaizen drive
+- **Excellence Award (FY25–26)** from Axis Max Life for migrating **12 products** in a platform modernization that nearly halved new-product delivery time
+
+## Recent work
+
+- **Policy reinstatement:** connecting the flow across 8 Spring Boot microservices and 15 partner callback APIs, with DynamoDB, async processing on SQS and encrypted callbacks
+- **Policy onboarding:** moved Excel business rules to JSON config on S3/CloudFront, removing 3–4 database calls per policy across 12 retail products and group insurance
+- **Partner APIs:** rate-limited premium, benefit-calculation and benefit-illustration PDF APIs used by fintech and aggregator partners
+- **Faster policy journey:** prefilled 90% of customer fields in a 6-stage journey using secure lookups, DOB checks and Redis OTP
 
 ## Code worth reading
 
@@ -23,7 +33,7 @@
 ## Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,kafka,react,mysql,mongodb,redis,aws,docker,jenkins,gitlab,idea&theme=dark&perline=6" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mongodb,mysql,redis,kafka,aws,docker,jenkins,maven,gitlab,react&theme=dark&perline=6" alt="tech stack" />
 </p>
 
 ## Activity
